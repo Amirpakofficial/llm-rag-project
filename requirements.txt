@@ -1,0 +1,14 @@
+langchain>=0.0.XXX
+faiss-cpu             
+sentence-transformers
+transformers
+torch
+faiss-cpu
+tqdm
+uvicorn
+fastapi
+python-multipart
+pdfplumber
+pypdf
+numpy
+scikit-learn
